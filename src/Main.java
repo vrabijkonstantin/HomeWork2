@@ -1,15 +1,73 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+public class Main{
+    public static void main(String[] args){
+        System.out.println("Задача №1");
+        var dog = 8.0;
+        var cat = 3.6;
+        var paper = 763789;
+        System.out.println("dog = " + dog);
+        System.out.println("cat = " + cat);
+        System.out.println("paper = " + paper);
+        System.out.println();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        System.out.println("Задача №2");
+        dog = dog + 4;
+        cat = cat + 4;
+        paper = paper + 4;
+        System.out.println("dog = " + dog);
+        System.out.println("cat = " + cat);
+        System.out.println("paper = " + paper);
+        System.out.println();
+
+        System.out.println("Задача №3");
+        dog = dog - 3.5;
+        cat = cat - 1.6;
+        paper = paper - 7639;
+        System.out.println("dog = " + dog);
+        System.out.println("cat = " + cat);
+        System.out.println("paper = " + paper);
+        System.out.println();
+
+        System.out.println("Задача №4");
+        var friend = 19;
+        System.out.println("friend = " + friend);
+        friend = friend + 2;
+        System.out.println("friend = " + friend);
+        friend = friend / 7;
+        System.out.println("friend = " + friend);
+        System.out.println();
+
+        System.out.println("Задача №5");
+        var frog = 3.5;
+        System.out.println("frog = " + frog);
+        frog = frog * 10;
+        System.out.println("frog = " + frog);
+        frog = frog / 3.5;
+        System.out.println("frog = " + frog);
+        frog = frog + 4;
+        System.out.println("frog = " + frog);
+        System.out.println();
+
+        System.out.println("Задача №6");
+        var firstBoxerWeight = 78.2;
+        var secondBoxerWeight = 82.7;
+        var sumBoxersWeight = secondBoxerWeight + firstBoxerWeight;
+        System.out.println("Общая масса боксеров = " + sumBoxersWeight + "кг");
+        var weightDifference = secondBoxerWeight - firstBoxerWeight;
+        System.out.println("Разница в весе на " + weightDifference + "кг");
+        System.out.println();
+
+        System.out.println("Задача №7");
+        var remainderWeight = secondBoxerWeight % firstBoxerWeight;
+        System.out.println("Остаток от деления масс = " + remainderWeight);
+        System.out.println();
+
+        System.out.println("Задача №8");
+        var hours = 640;
+        var worktime = 8;
+        var workers = 640 / 8;
+        System.out.println("Количество рабочих = " + workers);
+        workers = workers + 94;
+        hours = hours + 8 * 94;
+        System.out.println("Если в компании работает = " + workers + " человек, то всего " + hours + " часов работы может быть поделено между сотрудниками");
     }
 }
